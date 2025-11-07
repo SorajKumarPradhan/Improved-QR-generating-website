@@ -1,0 +1,13 @@
+<h2>OUR MISSION</h2>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Perferendis natus ipsum ea amet, ducimus voluptates asperiores eum
+            vitae ex dolores blanditiis in beatae eaque culpa dolor ipsa
+            exercitationem, laudantium eius iste delectus doloremque porro dicta
+            quis perspiciatis? Optio explicabo laborum id, amet quas illum vitae
+            enim obcaecati quae consequatur. Modi.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus
+            culpa beatae ea expedita vero aperiam deleniti laborum alias et non.
+          </p>

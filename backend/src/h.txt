@@ -1,0 +1,21 @@
+  console.log(req.body.Url);
+  const data: string = req.body.Url;
+
+  const value = urlSchema.safeParse(data);
+  if (!value.success) {
+    return res.status(403).json({
+      message: "length is too long",
+    });
+  }
+  qrcode.toDataURL(data, (err, url) => {
+    if (err) {
+      res.status(411).json({
+        message: "qr not generated",
+      });
+    } else {
+      res.json({
+        URL: url,
+        message: "Qrcode generated successfully",
+      });
+    }
+  });
